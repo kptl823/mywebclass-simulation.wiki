@@ -40,3 +40,33 @@ Acceptance Criteria:
 Ensure that all website features can be accessed and used using a keyboard alone.
 Use the "tab" key to move between links and form fields in a logical and intuitive order.
 Test the website's accessibility using a keyboard-only navigation to verify that all content is accessible to users with mobility impairments.
+
+Summary of Web Accessibility Research
+
+Conducted research to ensure website accessibility for users with disabilities
+Identified and addressed barriers to access through user testing and technical audits
+Implemented changes to make website more accessible
+ Business Legal Requirements for Web Accessibility Research
+
+Laws such as the ADA and Section 508 require businesses to ensure website accessibility for users with disabilities
+Research should be done in compliance with these laws, including obtaining informed consent, ensuring privacy and confidentiality, using accessible research methods, and following ethical guidelines
+ Legal Requirements for Web Accessibility
+
+Laws such as the ADA and Section 508 require websites to be accessible to users with disabilities
+Websites should be designed to provide equal access and opportunity to all users, including those with disabilities
+ Positive Tests for Web Accessibility Implementation
+
+Use of descriptive alt tags for images and other non-text content
+Implementation of clear and consistent navigation
+Use of high-contrast color schemes for text and background
+Use of descriptive link text
+ Negative Tests for Web Accessibility Implementation
+
+Testing with screen readers to identify issues with non-text content, links, and navigation
+Testing with keyboard-only navigation to identify issues with accessibility
+Testing with different browser settings to identify issues with color contrast and font size
+ Tools and Technologies for Web Accessibility Implementation and Testing
+
+Accessibility testing tools such as WebAIM's Wave tool and AChecker
+Screen readers such as NVDA and JAWS
+Keyboard navigation testing tools such as Keyboard Accessibility Checker and Keynav
