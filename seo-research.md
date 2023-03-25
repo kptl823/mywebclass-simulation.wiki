@@ -31,7 +31,7 @@ Site speed testing tools such as Google PageSpeed Insights and GTmetrix
 Broken link checkers such as Broken Link Checker and Screaming Frog SEO Spider
 
 
-**User Story 1: **As a website owner, I want to improve my website's local SEO so that it ranks higher in local search results and attracts more local customers.
+**User Story 1:** As a website owner, I want to improve my website's local SEO so that it ranks higher in local search results and attracts more local customers.
 
 Priority: High
 
