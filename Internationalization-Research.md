@@ -4,7 +4,7 @@
 
 The business requirement for internationalization is to make the website accessible to users from different countries and cultures. By supporting multiple languages, the website can expand its user base and increase engagement with international audiences.
 
-**Positive Tests:*
+**Positive Tests:***
 
 Positive tests for internationalization include checking that the website can serve different language versions based on the user's language preference. Other positive tests include verifying that the website's interface elements, such as menus and buttons, are translated correctly and that the website's content displays correctly in different languages.
 
