@@ -16,3 +16,29 @@ Negative tests for internationalization include checking that the website return
 
 To implement internationalization, tools like gettext and libraries like i18next can be used to handle language translations.
 To test internationalization features, tools like BrowserStack and CrossBrowserTesting can be used to simulate different user locations and language preferences.
+
+**User Story 1:** As a website owner, I want to implement internationalization features so that my website can be accessed by users from different countries and cultures.
+
+Priority: High
+Estimated Effort: 10 days
+Story Points: 20
+
+Acceptance Criteria:
+
+The website's codebase is updated to support internationalization, with language files created for each supported language.
+The website's interface elements, such as menus, buttons, and forms, are translated correctly for each supported language.
+The website's content, including text, images, and videos, are translated correctly for each supported language.
+The website's backend and database are updated to handle language-specific content, such as date formats, currency symbols, and address formats.
+
+**User Story 2:** As a website user, I want to be able to change the currency displayed on the website, so that I can easily see the prices in my preferred currency.
+
+Priority: Medium
+Estimated Effort: 5 days
+Story Points: 8
+
+Acceptance Criteria:
+
+The website's codebase is updated to support multiple currencies, with currency files created for each supported currency.
+The website's backend and database are updated to handle currency conversions and exchange rates.
+The website's currency detection feature is implemented, which detects the user's preferred currency based on their browser settings or user selection.
+The website's currency switcher feature is implemented, which allows the user to switch between supported currencies.
