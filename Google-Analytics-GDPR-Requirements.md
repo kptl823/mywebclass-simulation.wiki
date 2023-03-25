@@ -1,4 +1,4 @@
-A slide explaining your research into GDPR Compliance and Google Analytics Consent
+ GDPR Compliance and Google Analytics Consent
 
 My research focuses on the General Data Protection Regulation (GDPR) compliance requirements related to Google Analytics consent. Google Analytics is a popular web analytics service that allows website owners to track user behavior on their site. However, the collection and processing of user data through Google Analytics is subject to GDPR regulations, which require explicit user consent for data collection and processing.
 
@@ -8,7 +8,6 @@ My research explores the different approaches that website owners can take to ac
 
 Overall, my research highlights the importance of GDPR compliance for Google Analytics consent and provides practical guidance for website owners on how to achieve compliance while still providing valuable insights into user behavior on their website.
 
-A slide explaining technical implementation of this requirement
 Title: Technical Implementation of GDPR Compliance for Google Analytics Consent
 
 Content:
@@ -33,7 +32,6 @@ Disable advertising features
 Set data retention periods
 It is important to regularly review and update your technical implementation of GDPR compliance for Google Analytics consent to ensure ongoing compliance with GDPR regulations.
 
-A slide with a 5-10 second screen recording (not with your phone) of your site showing your implementation working and show the browser console local storage and cookies to see that it works.
 Title: Screen Recording of GDPR Compliance Implementation for Google Analytics Consent
 
 Content:
@@ -48,7 +46,6 @@ Show that user data is only collected and processed if the user has given explic
 The screen recording should be 5-10 seconds long and highlight the key features of the GDPR compliance implementation for Google Analytics consent.
 The screen recording can be used to provide visual evidence of GDPR compliance and demonstrate to users that their privacy is being protected.
 
-A Slide with a photo of your privacy policy
 Title: Privacy Policy
 
 Content:
@@ -66,6 +63,25 @@ How users can opt-out of receiving marketing emails or other communications.
 It is important to have a privacy policy that is easy to understand and accessible to users.
 The privacy policy should be prominently displayed on the website or app and be easily accessible from the homepage.
 A privacy policy can help build trust with users and demonstrate a commitment to protecting their privacy and data.
+
+Title: Confirmation Modal for GDPR Compliance
+
+Content:
+
+A confirmation modal is a pop-up window that appears on a website or app to obtain user consent for data collection and processing.
+A confirmation modal for GDPR compliance typically includes the following elements:
+A clear statement of the purpose of data collection and processing.
+A description of the types of data that will be collected and how it will be used.
+A checkbox or button that the user can click to give explicit consent for data collection and processing.
+An option for the user to decline consent and not have their data collected or processed.
+The confirmation modal should be easy to understand and should not use confusing or technical language.
+The confirmation modal should be displayed prominently on the website or app and be easily accessible from the homepage.
+The confirmation modal should be designed to be unobtrusive and not interfere with the user's experience on the website or app.
+A confirmation modal for GDPR compliance can help website and app owners demonstrate their commitment to protecting user privacy and complying with GDPR regulations.
+
+
+
+
 
 
 
