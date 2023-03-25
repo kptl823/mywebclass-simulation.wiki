@@ -1,4 +1,4 @@
-**Internationalization ** is the process of designing and developing a website to support multiple languages, scripts, and cultural conventions. To support internationalization, the website must have a mechanism to detect the user's language preference and serve the appropriate language version of the website.
+**Internationalization** is the process of designing and developing a website to support multiple languages, scripts, and cultural conventions. To support internationalization, the website must have a mechanism to detect the user's language preference and serve the appropriate language version of the website.
 
 **Business Requirement:**
 
