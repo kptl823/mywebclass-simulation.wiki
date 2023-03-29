@@ -17,7 +17,7 @@ Optimization of images with descriptive file names and alt tags
 Consistent and high-quality content creation
 Implementation of schema markup for enhanced search engine visibility
 
-** Negative Tests for SEO Implementation**
+**Negative Tests for SEO Implementation**
 
 Testing with search engine crawlers to identify issues with crawlability and indexing
 Testing with mobile devices to identify issues with mobile-friendliness and responsiveness
