@@ -1,6 +1,0 @@
-SEO
-Web Accessibility
-Legal Research
-GDPR
-Responsive Webpage
-Internationalization
